@@ -13,4 +13,5 @@ dash
 After running GAUCHE_notebook.ipynb there should be a link to the dashboard after the last cell of the notebook
 If it doesn't work, GAUCHE_dashboard.pdf is a copy
 
-Dataset found at : https://www.kaggle.com/datasets/christinezinkand/storms
+Dataset : Storms - NOAA Atlantic Best Track Data by Christine Zinkand
+https://www.kaggle.com/datasets/christinezinkand/storms
