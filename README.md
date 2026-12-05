@@ -10,5 +10,5 @@ statsmodels.tsa.holtwinters
 plotly.graph_objects
 dash
 
-After running there should be a link to the dashboard after the last cell of the notebook
-If it doesn't work, Dashboard.pdf is a copy
+After running GAUCHE_notebook there should be a link to the dashboard after the last cell of the notebook
+If it doesn't work, GAUCHE_dashboard.pdf is a copy
